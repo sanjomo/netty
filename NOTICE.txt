@@ -8,6 +8,12 @@ Please visit the Netty web site for more information:
 
 Copyright 2014 The Netty Project
 
+The HTTP/3 capsule, datagram and WebTransport wire helpers, frame guard, HMAC
+QUIC Retry token handler and server-prefix connection ID generator include code
+adapted from WebTransport4J (https://github.com/webtransport4j/webtransport4j).
+Copyright 2026 Santhosh Mohan and the WebTransport4J Project.
+Licensed under the Apache License, Version 2.0.
+
 The Netty Project licenses this file to you under the Apache License,
 version 2.0 (the "License"); you may not use this file except in compliance
 with the License. You may obtain a copy of the License at:
